@@ -5,7 +5,7 @@ import '../models/expense_entry.dart';
 import '../services/prefs_service.dart';
 import 'reports_page.dart';
 import 'settings_page.dart';
-import 'third_page.dart';
+// import 'third_page.dart';
 
 class SecondPage extends StatefulWidget {
   final String userName;
